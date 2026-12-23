@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Festa in Tram: scegli la canzone</title>
+<meta name="description" content="Sei a bordo? Seguici su Instagram e aggiungi la tua canzone alla playlist della festa.">
+<meta name="theme-color" content="#b7003e">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Poppins:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--red:#b7003e;--deep:#86002d;--sun:#ffd23c;--ink:#2a0a16;--soft:#6d4a57;--line:#ead5dc}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{min-height:100%}
+body{margin:0;background:var(--red);color:var(--ink);font:16px/1.5 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Oswald,Impact,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+button,input{font:inherit;color:inherit}
+button,a.btn{cursor:pointer;min-height:48px;border:0;border-radius:12px;padding:10px 18px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+:focus-visible{outline:3px solid #1c5fd6;outline-offset:2px}
+.hero{color:#fff;text-align:center;padding:26px 16px 0;overflow:hidden}
+.hero h1{font-size:clamp(34px,9vw,52px)}
+.hero p{margin-top:8px}
+.hero svg{display:block;width:min(620px,112%);margin:14px 50% 0;transform:translateX(-50%)}
+.sheet{background:#fff;padding:26px 16px 48px}
+.in{max-width:440px;margin:auto}
+.in h2{font-size:28px;margin-bottom:8px}
+.in>p,.done p{color:var(--soft)}
+.big{width:100%;min-height:58px!important;font-size:18px;margin-top:18px}
+.red{background:var(--red);color:#fff}
+.sun{background:var(--sun);color:var(--ink)}
+.link{background:none;color:var(--red);width:100%;margin-top:8px;text-decoration:underline;text-underline-offset:3px}
+.tag{margin-top:26px;background:var(--sun);border-radius:16px;padding:20px}
+.tag h2{font-size:23px}.tag p{color:var(--ink)}
+.tag button{background:var(--ink);color:#fff;margin-top:14px;width:100%}
+.sp{background:#1ed760;color:#0b1f12}
+.try{font-size:14px;margin-top:10px!important}
+</style>
+</head>
+<body>
+<main id="v-ospite">
+  <div class="hero">
+    <h1>Scegli la prossima canzone</h1>
+    <p>Sei a bordo: la musica la fai anche tu.</p>
+    <svg viewBox="0 0 620 250" role="img" aria-label="Un tram giallo in festa">
+      <path d="M0 26Q310 52 620 26" fill="none" stroke="#ff7ba2" stroke-width="3"/>
+      <path d="M0 250V150h60v-34h70v50h60v-70h84v44h70V84h78v62h64v-40h70v52h64v92z" fill="#9d0035"/>
+      <path d="M310 78l-34-20 40-18" fill="none" stroke="#2a0a16" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="292" y="35" width="46" height="6" rx="3" fill="#2a0a16"/>
+      <path d="M112 92q4-20 26-20h344q22 0 26 20z" fill="#fff3cf"/>
+      <path d="M96 92h428q10 0 12 12l8 104H76l8-104q2-12 12-12z" fill="#ffd23c"/>
+      <path d="M79 168h462l3 40H76z" fill="#f0b41f"/>
+      <path d="M81 160h458v8H81z" fill="#fff3cf"/>
+      <g fill="#5a0c26"><rect x="104" y="106" width="50" height="46" rx="6"/><rect x="222" y="106" width="52" height="46" rx="6"/><rect x="284" y="106" width="52" height="46" rx="6"/><rect x="346" y="106" width="52" height="46" rx="6"/><rect x="466" y="106" width="50" height="46" rx="6"/></g>
+      <g fill="#b7003e"><rect x="166" y="104" width="44" height="100" rx="5"/><rect x="410" y="104" width="44" height="100" rx="5"/></g>
+      <g fill="#ffe89a"><rect x="172" y="110" width="14" height="60" rx="3"/><rect x="190" y="110" width="14" height="60" rx="3"/><rect x="416" y="110" width="14" height="60" rx="3"/><rect x="434" y="110" width="14" height="60" rx="3"/></g>
+      <g fill="#ff9dba"><circle cx="129" cy="130" r="9"/><path d="M113 152q2-14 16-14t16 14z"/><circle cx="310" cy="128" r="9"/><path d="M294 152q2-15 16-15t16 15zM296 140l-8-22 5-2 9 20zM324 140l8-22-5-2-9 20z"/></g>
+      <g fill="#fff"><circle cx="248" cy="130" r="9"/><path d="M232 152q2-14 16-14t16 14zM262 142l7-24-5-2-8 22z"/><circle cx="372" cy="130" r="9"/><path d="M356 152q2-14 16-14t16 14z"/><circle cx="491" cy="129" r="9"/><path d="M475 152q2-14 16-14t16 14zM478 142l-7-24 5-2 8 22z"/></g>
+      <g fill="#fff"><path d="M104 104l12 0-6 12zM134 104h12l-6 12zM232 104h12l-6 12zM294 104h12l-6 12zM356 104h12l-6 12zM478 104h12l-6 12z"/></g>
+      <circle cx="92" cy="188" r="8" fill="#fff8dd"/><circle cx="528" cy="188" r="8" fill="#fff8dd"/>
+      <path d="M130 208h360l-14 18H144z" fill="#2a0a16"/>
+      <g fill="#2a0a16" stroke="#c9a6b1" stroke-width="4"><circle cx="180" cy="224" r="15"/><circle cx="232" cy="224" r="15"/><circle cx="388" cy="224" r="15"/><circle cx="440" cy="224" r="15"/></g>
+      <path d="M0 241h620v9H0z" fill="#2a0a16"/>
+      <g fill="#fff"><path d="M40 92v-34l22-6v32a8 7 0 1 1-5-6V64l-12 3v27a8 7 0 1 1-5-2zM566 84V54l5-1v33a8 7 0 1 1-5-2z"/></g>
+    </svg>
+  </div>
+  <div class="sheet"><div class="in">
+    <section id="s1">
+      <h2>Prima passa dal nostro Instagram</h2>
+      <p>Seguici, poi torna qui: il prossimo passo è Spotify.</p>
+      <a class="btn red big" id="ig" target="_blank" rel="noopener" href="https://www.instagram.com/festaintrammilano/">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8" fill="currentColor"/></svg>
+        Seguici e scegli la canzone</a>
+      <button class="link" id="skip" type="button">Vai a Spotify</button>
+    </section>
+    <section id="s2" hidden>
+      <h2 id="h2" tabindex="-1">Ora aggiungi la tua canzone</h2>
+      <p>Apri la playlist della festa su Spotify, entra come collaboratore e aggiungi il brano che vuoi ascoltare. Serve un account Spotify.</p>
+      <a class="btn sp big" id="sp" target="_blank" rel="noopener">Apri la playlist su Spotify</a>
+      <p class="try" id="try" hidden>Prova: per ora il pulsante apre Spotify, non ancora la playlist della festa.</p>
+      <button class="link" id="back" type="button">Torna al passo Instagram</button>
+      <div class="tag"><h2>Fai una storia dal tram</h2><p>Taggaci: ricondividiamo le più belle.</p><button id="copy" type="button">Copia @festaintrammilano</button></div>
+    </section>
+  </div></div>
+</main>
+
+
+<script>
+{
+/* Link di invito alla playlist della festa: su Spotify vale 7 giorni, quindi va cambiato prima di ogni festa. */
+const PLAYLIST='https://open.spotify.com/playlist/3ZbCUgCINqE5IRli81nux2?si=0e6633bb6ea547de&pt=a72e5a2cd28c2add4e3ba6375cd78a22';
+const $=i=>document.getElementById(i),K='fit-passo';
+$('sp').href=PLAYLIST||'https://open.spotify.com/';$('try').hidden=!!PLAYLIST;
+const step=n=>{$('s1').hidden=n!==1;$('s2').hidden=n!==2;try{sessionStorage.setItem(K,n)}catch{}};
+let s=1;try{s=+sessionStorage.getItem(K)||1}catch{}step(s===2?2:1);
+$('ig').addEventListener('click',()=>setTimeout(()=>step(2),400));
+$('skip').addEventListener('click',()=>{step(2);$('h2').focus()});
+$('back').addEventListener('click',()=>step(1));
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('@festaintrammilano');$('copy').textContent='Copiato'}catch{$('copy').textContent='@festaintrammilano'}});
+}
+</script>
+</body>
+</html>
